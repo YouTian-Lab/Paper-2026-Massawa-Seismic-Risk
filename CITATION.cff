@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the archived release corresponding to the version you used.
+type: software
+title: 'Massawa Seismic Risk: Seismic Performance and Retrofit Assessment of a Historic Masonry Building'
+authors:
+- family-names: You
+  given-names: Tian
+  affiliation: College of Civil Engineering, Nanjing Tech University
+  orcid: https://orcid.org/0000-0003-1671-2128
+- family-names: Goda
+  given-names: Katsuichiro
+  affiliation: Department of Earth Sciences, Western University
+  orcid: https://orcid.org/0000-0003-3900-2153
+- family-names: De Risi
+  given-names: Raffaele
+  affiliation: School of Civil, Aerospace and Design Engineering, University of Bristol
+  orcid: https://orcid.org/0000-0002-5496-9656
+- family-names: Tesfamariam
+  given-names: Solomon
+  affiliation: Department of Civil and Environmental Engineering, University of Waterloo
+  orcid: https://orcid.org/0000-0001-5353-5250
+repository-code: https://github.com/YouTian-Lab/Paper-2026-Massawa-Seismic-Risk
+abstract: Python software for assessing the seismic performance of a historic masonry building in Massawa, Eritrea. The workflow converts IFC geometry into a three-dimensional OpenSees macroelement model, runs pushover and bidirectional incremental dynamic analyses, and compares fragility and annual damage-state exceedance frequencies before and after a reinforced concrete wall retrofit. The repository includes the case-study IFC model with retrofit wall locations. Ground motions, hazard data, and third-party analysis scripts are excluded. The README lists the local inputs required to reproduce the case study.
+keywords:
+- Massawa
+- Eritrea
+- historical masonry buildings
+- seismic risk
+- seismic fragility
+- incremental dynamic analysis
+- seismic retrofit
+- OpenSeesPy
+- IFC
+license: GPL-3.0-only

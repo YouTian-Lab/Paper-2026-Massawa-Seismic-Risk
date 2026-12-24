@@ -1,0 +1,29 @@
+*.docx
+~$*.docx
+*.pptx
+~$*.pptx
+
+.agents/
+.env
+.env/
+.venv/
+.vscode/
+.pytest_cache/
+*.egg-info/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+tmp/
+results/
+/.cloudrun/
+/config_cloudrun.yaml
+
+# 仅公开分析使用的 IFC 模型，其余数据和合作方代码保留在本地。
+/data/*
+!/data/Ar. Tesfai  - YT BIM and OpenSees modeling/
+/data/Ar. Tesfai  - YT BIM and OpenSees modeling/*
+!/data/Ar. Tesfai  - YT BIM and OpenSees modeling/Massawa Brick Masonry Building.ifc
+
+论文/

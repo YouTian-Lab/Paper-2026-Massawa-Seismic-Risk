@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "massawa-seismic-risk"
+version = "0.1.0"
+description = "Seismic performance, risk and retrofit assessment of a masonry building in Massawa."
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "concretedesignpy==0.5.0",
+    "eqsig",
+    "ifcopenshell",
+    "matplotlib",
+    "mento==1.6.1",
+    "MDOFModel>=0.8.3",
+    "numpy",
+    "openseespy==3.8.0.0",
+    "pandas",
+    "scipy",
+    "shapely",
+    "tqdm"
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv]
+environments = [
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+    "sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
+
+[tool.uv.sources]
+openseespy = [
+    { path = "vendor/openseespy-3.8.0.0+masonry.1-cp312-cp312-win_amd64.whl", marker = "sys_platform == 'win32'" },
+    { path = "vendor/openseespy-3.8.0.0+masonry.1-cp312-cp312-linux_x86_64.whl", marker = "sys_platform == 'linux'" },
+]
